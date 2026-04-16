@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "homeTeamId": 1,
+    "awayTeamId": 5,
+    "homeTeam": "América",
+    "awayTeam": "Monterrey",
+    "date": "2026-02-07",
+    "stadium": "Estadio Azteca",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 0 },
+    "goals": [
+      { "player": "Brian Rodríguez", "minute": 52 }
+    ],
+    "stats": {
+      "possession": 57,
+      "shots": 14,
+      "shotsOnTarget": 5,
+      "fouls": 11,
+      "yellowCards": 3,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Brian Rodríguez",
+      "scorer": "Brian Rodríguez",
+      "assists": "Raphael Veiga"
+    }
+  },
+  {
+    "id": 2,
+    "homeTeamId": 2,
+    "awayTeamId": 1,
+    "homeTeam": "Guadalajara",
+    "awayTeam": "América",
+    "date": "2026-02-14",
+    "stadium": "Estadio Akron",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 0 },
+    "goals": [
+      { "player": "Roberto Alvarado", "minute": 38 }
+    ],
+    "stats": {
+      "possession": 48,
+      "shots": 11,
+      "shotsOnTarget": 4,
+      "fouls": 16,
+      "yellowCards": 5,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Roberto Alvarado",
+      "scorer": "Roberto Alvarado",
+      "assists": "Fernando Beltrán"
+    }
+  },
+  {
+    "id": 3,
+    "homeTeamId": 1,
+    "awayTeamId": 7,
+    "homeTeam": "América",
+    "awayTeam": "Tigres UANL",
+    "date": "2026-02-28",
+    "stadium": "Estadio Azteca",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 4 },
+    "goals": [
+      { "player": "André-Pierre Gignac", "minute": 15 },
+      { "player": "Juan Brunetta", "minute": 43 },
+      { "player": "André-Pierre Gignac", "minute": 67 },
+      { "player": "Sebastián Córdova", "minute": 78 },
+      { "player": "Raphael Veiga", "minute": 81 }
+    ],
+    "stats": {
+      "possession": 42,
+      "shots": 10,
+      "shotsOnTarget": 3,
+      "fouls": 14,
+      "yellowCards": 4,
+      "redCards": 1
+    },
+    "players": {
+      "bestPlayer": "André-Pierre Gignac",
+      "scorer": "André-Pierre Gignac",
+      "assists": "Juan Brunetta"
+    }
+  },
+  {
+    "id": 4,
+    "homeTeamId": 10,
+    "awayTeamId": 3,
+    "homeTeam": "Santos",
+    "awayTeam": "Cruz Azul",
+    "date": "2026-03-03",
+    "stadium": "Estadio TSM Corona",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 2 },
+    "goals": [
+      { "player": "Ángel Romero", "minute": 22 },
+      { "player": "Carlos Rodríguez", "minute": 58 },
+      { "player": "Harold Preciado", "minute": 73 }
+    ],
+    "stats": {
+      "possession": 40,
+      "shots": 9,
+      "shotsOnTarget": 4,
+      "fouls": 12,
+      "yellowCards": 3,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Ángel Romero",
+      "scorer": "Ángel Romero",
+      "assists": "Carlos Rodríguez"
+    }
+  },
+  {
+    "id": 5,
+    "homeTeamId": 2,
+    "awayTeamId": 10,
+    "homeTeam": "Guadalajara",
+    "awayTeam": "Santos",
+    "date": "2026-03-14",
+    "stadium": "Estadio Akron",
+    "status": "FINISHED",
+    "score": { "home": 3, "away": 0 },
+    "goals": [
+      { "player": "Roberto Alvarado", "minute": 12 },
+      { "player": "Cade Cowell", "minute": 34 },
+      { "player": "Fernando Beltrán", "minute": 71 }
+    ],
+    "stats": {
+      "possession": 63,
+      "shots": 19,
+      "shotsOnTarget": 8,
+      "fouls": 8,
+      "yellowCards": 1,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Roberto Alvarado",
+      "scorer": "Roberto Alvarado",
+      "assists": "Cade Cowell"
+    }
+  },
+  {
+    "id": 6,
+    "homeTeamId": 4,
+    "awayTeamId": 1,
+    "homeTeam": "Pumas UNAM",
+    "awayTeam": "América",
+    "date": "2026-03-21",
+    "stadium": "Estadio Olímpico Universitario",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 0 },
+    "goals": [
+      { "player": "Guillermo Martínez", "minute": 56 }
+    ],
+    "stats": {
+      "possession": 46,
+      "shots": 12,
+      "shotsOnTarget": 5,
+      "fouls": 13,
+      "yellowCards": 3,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Guillermo Martínez",
+      "scorer": "Guillermo Martínez",
+      "assists": "César Huerta"
+    }
+  },
+  {
+    "id": 7,
+    "homeTeamId": 10,
+    "awayTeamId": 1,
+    "homeTeam": "Santos",
+    "awayTeam": "América",
+    "date": "2026-04-04",
+    "stadium": "Estadio TSM Corona",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 1 },
+    "goals": [
+      { "player": "Víctor Dávila", "minute": 28 },
+      { "player": "Harold Preciado", "minute": 63 }
+    ],
+    "stats": {
+      "possession": 51,
+      "shots": 13,
+      "shotsOnTarget": 5,
+      "fouls": 10,
+      "yellowCards": 2,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Víctor Dávila",
+      "scorer": "Víctor Dávila",
+      "assists": "Érick Sánchez"
+    }
+  },
+  {
+    "id": 8,
+    "homeTeamId": 1,
+    "awayTeamId": 3,
+    "homeTeam": "América",
+    "awayTeam": "Cruz Azul",
+    "date": "2026-04-11",
+    "stadium": "Estadio Azteca",
+    "status": "FINISHED",
+    "score": { "home": 1, "away": 1 },
+    "goals": [
+      { "player": "Alejandro Zendejas", "minute": 55 },
+      { "player": "Ángel Romero", "minute": 72 }
+    ],
+    "stats": {
+      "possession": 53,
+      "shots": 16,
+      "shotsOnTarget": 6,
+      "fouls": 18,
+      "yellowCards": 5,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Érick Sánchez",
+      "scorer": "Alejandro Zendejas",
+      "assists": "Cristian Borja"
+    }
+  },
+  {
+    "id": 9,
+    "homeTeamId": 8,
+    "awayTeamId": 10,
+    "homeTeam": "Pachuca",
+    "awayTeam": "Santos",
+    "date": "2026-04-11",
+    "stadium": "Estadio Hidalgo",
+    "status": "FINISHED",
+    "score": { "home": 4, "away": 2 },
+    "goals": [
+      { "player": "Salomón Rondón", "minute": 10 },
+      { "player": "Oussama Idrissi", "minute": 33 },
+      { "player": "Harold Preciado", "minute": 47 },
+      { "player": "Salomón Rondón", "minute": 61 },
+      { "player": "Nelson Deossa", "minute": 75 },
+      { "player": "Juan Ferney Otero", "minute": 82 }
+    ],
+    "stats": {
+      "possession": 58,
+      "shots": 21,
+      "shotsOnTarget": 10,
+      "fouls": 9,
+      "yellowCards": 2,
+      "redCards": 0
+    },
+    "players": {
+      "bestPlayer": "Salomón Rondón",
+      "scorer": "Salomón Rondón",
+      "assists": "Oussama Idrissi"
+    }
+  },
+  {
+    "id": 10,
+    "homeTeamId": 4,
+    "awayTeamId": 2,
+    "homeTeam": "Pumas UNAM",
+    "awayTeam": "Guadalajara",
+    "date": "2026-04-19",
+    "stadium": "Estadio Olímpico Universitario",
+    "status": "UPCOMING"
+  },
+  {
+    "id": 11,
+    "homeTeamId": 3,
+    "awayTeamId": 5,
+    "homeTeam": "Cruz Azul",
+    "awayTeam": "Monterrey",
+    "date": "2026-04-26",
+    "stadium": "Estadio Ciudad de los Deportes",
+    "status": "UPCOMING"
+  },
+  {
+    "id": 12,
+    "homeTeamId": 7,
+    "awayTeamId": 2,
+    "homeTeam": "Tigres UANL",
+    "awayTeam": "Guadalajara",
+    "date": "2026-04-26",
+    "stadium": "Estadio Universitario",
+    "status": "UPCOMING"
+  }
+]

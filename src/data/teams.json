@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "América" },
+  { "id": 2, "name": "Guadalajara" },
+  { "id": 3, "name": "Cruz Azul" },
+  { "id": 4, "name": "Pumas UNAM" },
+  { "id": 5, "name": "Monterrey" },
+  { "id": 6, "name": "Toluca" },
+  { "id": 7, "name": "Tigres UANL" },
+  { "id": 8, "name": "Pachuca" },
+  { "id": 9, "name": "Atlas" },
+  { "id": 10, "name": "Santos" }
+]
